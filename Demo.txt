@@ -16,3 +16,4 @@ steps to upload file on git hub
 12  git remote add origin https://github.com/Sahil-Bhagyawant/inds-tool.git
    13   git push -f origin master
 
+14  clear    for clear commands
