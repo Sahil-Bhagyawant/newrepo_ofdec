@@ -1,1 +1,18 @@
 These is demo file
+
+steps to upload file on git hub
+
+1  git--version
+    2  git --version
+    3  ls
+    4   git init
+    5     git config --global user.name "Sahil-Bhagyawant"
+   6  git config --global user.email "sahilbhagyawant99@gmail.com"
+   7  git config --list
+   8  ls
+   9  git add Demo.txt
+   10  git commit -m "demo file created and commited"
+  11  (copy the repo link where we add these file )
+12  git remote add origin https://github.com/Sahil-Bhagyawant/inds-tool.git
+   13   git push -f origin master
+
